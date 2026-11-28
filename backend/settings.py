@@ -91,8 +91,8 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.oracle',
         'NAME': 'localhost:1521/FREEPDB1',
-        'USER': 'sales_incentive',
-        'PASSWORD': 'Oracle123',  
+        'USER': 'system',
+        'PASSWORD': '123456',  
         'HOST': '',
         'PORT': '',
     }
